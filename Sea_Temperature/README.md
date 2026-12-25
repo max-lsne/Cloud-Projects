@@ -72,7 +72,7 @@ Web application built on AWS to provide real-time sea temperature data with high
 - IAM role management
 - Regular security updates
 
-## 📊 Performance Metrics
+## 📊 Performance targets (design goals, not measured)
 - Response time < 200ms
 - 99.99% availability
 - Auto scaling threshold at 70% CPU
