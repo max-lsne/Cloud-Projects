@@ -1,6 +1,9 @@
-# AWS-Projects
-Collection of my projects on AWS
+# AWS design exercises, August 2025
 
-Hi, I'm Max, a French who's into Cloud Solutions and likes building all kind of things.
+Three small AWS designs from when I was learning cloud architecture. They are study work, not running products.
 
-This is a portfolio of my AWS projects as I'm ramping up in the Cloud Architecting ecosystem :raised_hands:
+| Folder | What is there | What is not |
+|---|---|---|
+| [Health_Metrics_Tracker](Health_Metrics_Tracker) | Diagram, write-up and a CloudFormation template for a daily health data pipeline | The Lambda functions in the template are placeholders: they do not call Garmin, Withings or MyFitnessPal |
+| [Receipts_Processor](Receipts_Processor) | Lambda code that reads receipts with Textract, stores them in DynamoDB and sends an email, from a Tech With Lucy tutorial | Infrastructure code |
+| [Sea_Temperature](Sea_Temperature) | Diagram and write-up of a load-balanced web app across three zones | Code |
